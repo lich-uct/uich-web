@@ -66,8 +66,11 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addFilter("where", (arr, key, val) => (arr || []).filter((x) => x[key] === val));
-  // přesune položky s daným klíčem na začátek (např. vedoucího skupiny)
-  eleventyConfig.addFilter("putFirst", (arr, key, val) => [...(arr || []).filter((x) => x[key] === val), ...(arr || []).filter((x) => x[key] !== val)]);
+  // seřadí položky podle zadaného pořadí klíčů; nevyjmenované zůstanou za nimi v původním pořadí
+  eleventyConfig.addFilter("orderBy", (arr, key, order) => {
+    const rank = (x) => { const i = order.indexOf(x[key]); return i < 0 ? order.length : i; };
+    return (arr || []).map((x, i) => [x, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map((p) => p[0]);
+  });
 
   // Drobečková navigace: řetězec rodičů od úvodní stránky
   eleventyConfig.addFilter("crumbs", (id, pages) => {

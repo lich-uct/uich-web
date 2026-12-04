@@ -25,7 +25,7 @@ id: skupina-chemoinformatika
   </div>
   <h2>Členové</h2>
   <div class="pp" id="gchem">
-  {%- for p in (lide.zamestnanci.concat(lide.doktorandi) | where("skupina", "chemoinformatika") | putFirst("slug", "sicho")) %}
+  {%- for p in (lide.zamestnanci.concat(lide.doktorandi) | where("skupina", "chemoinformatika") | orderBy("slug", ["sicho", "dehaen", "cmelo", "svozil", "vorsilak", "klimenko"])) %}
   {% include "partials/person.njk" %}
   {%- endfor %}
   </div>
