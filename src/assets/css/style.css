@@ -202,3 +202,6 @@ footer.ft{background:var(--foot);padding-block:30px 26px;font-size:12.5px}
 .guide .btn{flex:none}
 .guide-soft{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;margin-top:28px}
 .guide-soft p{margin:0}
+
+/* O ústavu: víc místa kolem řádku s čísly */
+.facts.facts-sp{margin:44px 0 48px}
