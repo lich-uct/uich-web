@@ -15,6 +15,7 @@ export default function (eleventyConfig) {
 
   // Statické soubory
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy({ "src/files": "files" });
 
   // Web může běžet v podadresáři (GitHub Pages: /uich-web/). Odkazy začínající „/“ se upraví automaticky.
   eleventyConfig.addPlugin(HtmlBasePlugin);

@@ -194,3 +194,11 @@ footer.ft{background:var(--foot);padding-block:30px 26px;font-size:12.5px}
 /* mapa webu */
 .smap ul{list-style:none;padding-left:18px}.smap>ul{padding-left:0}
 .smap li{margin:4px 0}
+
+/* studijní průvodce */
+.guide{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;background:var(--or);color:#25252f;border-radius:6px;padding:20px 24px;margin:0 0 26px}
+.guide p{margin:0;max-width:640px;font-size:16px;line-height:1.5}
+.guide b{display:block;font-size:19px;margin-bottom:2px}
+.guide .btn{flex:none}
+.guide-soft{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;margin-top:28px}
+.guide-soft p{margin:0}
