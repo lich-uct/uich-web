@@ -66,6 +66,8 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addFilter("where", (arr, key, val) => (arr || []).filter((x) => x[key] === val));
+  // přesune položky s daným klíčem na začátek (např. vedoucího skupiny)
+  eleventyConfig.addFilter("putFirst", (arr, key, val) => [...(arr || []).filter((x) => x[key] === val), ...(arr || []).filter((x) => x[key] !== val)]);
 
   // Drobečková navigace: řetězec rodičů od úvodní stránky
   eleventyConfig.addFilter("crumbs", (id, pages) => {
