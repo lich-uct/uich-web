@@ -1,0 +1,4 @@
+<li data-g="{{ p.skupina or '' }}" data-q="{{ p | searchText }}"><span class="t">{{ p.nazev }}</span>{% if p.autori %}{{ p.autori | authors3 }} {% endif %}<span class="j">{{ p.casopis }}</span> {{ p.citace }}.
+{%- if p.odkaz %} <a href="{{ p.odkaz }}">{{ "PDF" if (".pdf" in p.odkaz or "/pdf" in p.odkaz) else "odkaz" }}</a>
+{%- elif p.doi %} <a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% endif -%}
+<span class="gl" title="výzkumná skupina autorů z ústavu">{{ ("skupina " + site.groups[p.skupina].name) if p.skupina else "další práce ústavu" }}</span></li>

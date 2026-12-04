@@ -1,0 +1,30 @@
+---js
+{
+  layout: "layouts/base.njk",
+  pagination: {
+    data: "lide",
+    size: 1,
+    alias: "p",
+    // jen lidé, kteří mají v seznamu publikací aspoň jednu práci
+    before: function (data, all) {
+      const people = all.lide.zamestnanci.concat(all.lide.doktorandi);
+      const pubs = all.publikace || [];
+      return people.filter((x) => x.autor && pubs.some((q) => String(q.autori).split("; ").includes(x.autor)));
+    },
+  },
+  permalink: "/vyzkum/publikace/autor/{{ p.slug }}/",
+  navId: "publikace",
+  eleventyComputed: {
+    title: (d) => "Publikace: " + d.p.jmeno,
+    extraCrumb: (d) => d.p.jmeno,
+  },
+}
+---
+{%- set list = publikace | pubsOf(p.autor) -%}
+{%- set person = p -%}
+<div class="wrap">
+  <h1>{{ person.jmeno }}</h1>
+  <p class="lead">{{ person.role }}{% if person.skupina %}, skupina <a href="{{ site.pages[site.groups[person.skupina].page].url }}">{{ site.groups[person.skupina].name }}</a>{% endif %}. <a href="https://telefony.vscht.cz/cs/Person/{{ person.telefony }}">Profil v telefonním seznamu</a></p>
+  <p class="pcount">Publikací s afiliací ústavu: {{ list.length }}. <a href="/vyzkum/publikace/">Všechny publikace ústavu</a></p>
+  {% include "partials/publist.njk" %}
+</div>

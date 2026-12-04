@@ -1,0 +1,77 @@
+# Výukové zdroje (/studium/zdroje/). Sekce a jejich barvy jsou dané pořadím v _data/site.js (oblasti).
+#   oblast    bioinformatika | datova-analyza | chemoinformatika
+#   typ       štítek, např. "video · 5:35", "text", "kurz", "učebnice"
+#   jazyk     CZ | EN
+#   popis     krátký popis; smí obsahovat HTML odkaz
+- nazev: 'Bioinformatika: Základy'
+  url: https://vydavatelstvi.vscht.cz/detail-knihy/bioinformatika-zaklady-2
+  oblast: bioinformatika
+  typ: učebnice
+  jazyk: CZ
+  popis: Česká učebnice z VŠCHT, kterou napsala naše bývalá doktorandka Lucie Pfeiferová s Michalem Kolářem a Petrou Svatoňovou. Základy biologie, sekvenační techniky, bioinformatické databáze a nástroje.
+- nazev: 'Úvod do (genomické) bioinformatiky: skripta Genomika, algoritmy a analýza'
+  url: https://bio.img.cas.cz/GAA2025/GAA-skripta-v2022.pdf
+  oblast: bioinformatika
+  typ: text
+  jazyk: CZ
+  popis: Česká skripta Jana Pačese z ÚMG AV ČR, který u nás koordinuje výuku za ÚMG. Sekvenování, formáty, zarovnání, RNA-seq.
+- nazev: Úvod do bioinformatiky (PřF UK)
+  url: https://kfrserver.natur.cuni.cz/lide/fatima/bioinfo/introduction_schedule.html
+  oblast: bioinformatika
+  typ: video
+  jazyk: CZ
+  popis: 'Kurz Fatimy Cvrčkové s nahrávkami lekcí v češtině: práce se sekvencemi, databáze, fylogeneze.'
+- nazev: Úvod do lidského genomu
+  url: https://www.youtube.com/watch?v=jEJp7B6u_dY
+  oblast: bioinformatika
+  typ: video · 5:35
+  jazyk: EN
+  popis: Co je genom, jak je uspořádaný a co o něm dnes víme.
+- nazev: Projekt lidského genomu
+  url: https://www.youtube.com/watch?v=AhsIF-cmoQQ
+  oblast: bioinformatika
+  typ: video · 4:59
+  jazyk: EN
+  popis: Jak vědci poprvé přečetli celý lidský genom.
+- nazev: Co je to skládání genomu
+  url: https://www.youtube.com/watch?v=olYVS6pxhho
+  oblast: bioinformatika
+  typ: video · 4:45
+  jazyk: EN
+  popis: Jak se z milionů krátkých úseků DNA složí celý genom.
+- nazev: Jak měnit geny v laboratoři
+  url: https://www.youtube.com/watch?v=6tw_JVz_IEc
+  oblast: bioinformatika
+  typ: video · 5:28
+  jazyk: EN
+  popis: Jak vědci cíleně upravují geny.
+- nazev: StatQuest (Josh Starmer)
+  url: https://www.youtube.com/@statquest
+  oblast: datova-analyza
+  typ: video
+  jazyk: EN
+  popis: Statistika a strojové učení vysvětlené srozumitelně a s nadhledem. Autor je původně genetik.
+- nazev: '3Blue1Brown: Neural Networks'
+  url: https://www.3blue1brown.com/topics/neural-networks
+  oblast: datova-analyza
+  typ: video
+  jazyk: EN
+  popis: Vizuálně výjimečná série o tom, jak fungují neuronové sítě a velké jazykové modely.
+- nazev: 'Chemické listy: zvláštní číslo o chemoinformatice'
+  url: http://www.chemicke-listy.cz/ojs3/index.php/chemicke-listy/issue/view/250
+  oblast: chemoinformatika
+  typ: text
+  jazyk: CZ
+  popis: Osm česky psaných přehledových článků (2017), mj. autorů z ústavu.
+- nazev: Practical Cheminformatics Tutorials
+  url: https://github.com/PatWalters/practical_cheminformatics_tutorials
+  oblast: chemoinformatika
+  typ: kurz
+  jazyk: EN
+  popis: 'Notebooky Pata Walterse: vizualizace chemického prostoru, modely, klastrování. Viz i jeho <a href="https://patwalters.github.io/Practical-Cheminformatics-Index/">blog</a>.'
+- nazev: Deep Learning for Molecules & Materials
+  url: https://dmol.pub/
+  oblast: datova-analyza
+  typ: text
+  jazyk: EN
+  popis: 'Online kniha A. Whitea: grafové neuronové sítě, ekvivariance, generativní modely molekul.'

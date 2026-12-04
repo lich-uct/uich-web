@@ -1,0 +1,41 @@
+---
+id: skupina-chemoinformatika
+---
+<div class="wrap">
+  <h1>Chemoinformatika</h1>
+  <p class="lead">Spojujeme chemii a biologii s moderními informačními technologiemi. Vyvíjíme metody analýzy dat a strojového učení pro farmaceutický výzkum a vývoj léčiv a pracujeme i s molekulovým dockingem a atomistickými simulacemi.</p>
+  <div class="ctab">
+    <div>
+      <h2 class="mt-4em">Výzkum</h2>
+      <ul class="ar">
+        <li>Generativní modely a hluboké učení pro <i>de novo</i> návrh léčiv, včetně kombinace s AlphaFold a syntetické dostupnosti</li>
+        <li>Modely QSAR/QSPR a jejich férové hodnocení</li>
+        <li>Predikce metabolismu, inhibice cytochromů P450 a kožní senzitizace</li>
+        <li>Chemoinformatika a analýza dat pro infrastrukturu <a href="https://www.openscreen.cz/">CZ-OPENSCREEN</a> (<a href="https://www.img.cas.cz/">ÚMG AV ČR</a>)</li>
+        <li>Software pro automatické ukládání a zpracování chemických dat</li>
+      </ul>
+      <p>Spolupracujeme dlouhodobě s domácími i zahraničními pracovišti, mimo jiné s <a href="https://www.universiteitleiden.nl/">Universiteit Leiden</a>. Pro výpočetně náročné metody AI máme vlastní moderní hardware.</p>
+    </div>
+    <div class="soft">
+      <h3 class="mt0">Vedoucí skupiny</h3>
+      <p><b>Ing. Martin Šícho, Ph.D.</b> {% mail "Martin.Sicho@vscht.cz", "Martin Šícho", "mail ic" %}<br><a href="https://telefony.vscht.cz/cs/Person/1106">profil v telefonním seznamu</a></p>
+      <h3>Hledáme</h3>
+      <p>Studenty na bakalářské a diplomové práce a doktorandy.</p>
+    </div>
+  </div>
+  <h2>Členové</h2>
+  <div class="pp" id="gchem">
+  {%- for p in (lide.zamestnanci.concat(lide.doktorandi) | where("skupina", "chemoinformatika")) %}
+  {% include "partials/person.njk" %}
+  {%- endfor %}
+  </div>
+  <h2>Software</h2>
+  <p>QSPRpred, DrugEx, GenUI a FIP3. <a href="/vyzkum/software/">Přehled softwaru</a></p>
+  <h2>Vybrané publikace</h2>
+  <ul class="pub" id="gchempub">
+  {%- for p in (publikace | pubsByDoi(site.selectedPubs.chemoinformatika)) %}
+  {% include "partials/pub.njk" %}
+  {%- endfor %}
+  </ul>
+  <p><a href="/vyzkum/publikace/">Všechny publikace skupiny</a></p>
+</div>

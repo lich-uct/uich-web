@@ -1,0 +1,20 @@
+---
+id: lide
+---
+<div class="wrap">
+  <h1>Lidé na ústavu</h1>
+  <p class="lead">Kontakty (telefon, e-mail, místnost) najdete v profilu každého člověka v <a href="https://telefony.vscht.cz/">telefonním seznamu VŠCHT</a>.</p>
+  <div class="chips" id="pchips"><button type="button" class="chip on" data-v="all">Všichni</button><button type="button" class="chip" data-v="chemoinformatika">Chemoinformatika</button></div>
+  <h2 class="mt-4em">Zaměstnanci</h2>
+  <div class="pp" id="staff">
+  {%- for p in lide.zamestnanci %}
+  {% include "partials/person.njk" %}
+  {%- endfor %}
+  </div>
+  <h2>Doktorandi</h2>
+  <div class="pp" id="phd">
+  {%- for p in lide.doktorandi %}
+  {% include "partials/person.njk" %}
+  {%- endfor %}
+  </div>
+</div>

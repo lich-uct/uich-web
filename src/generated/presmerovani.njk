@@ -1,0 +1,21 @@
+---
+pagination:
+  data: site.redirects
+  size: 1
+  alias: r
+permalink: "{{ r.from }}"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ r.to }}">
+<link rel="canonical" href="{{ r.to }}">
+<title>Stránka se přesunula</title>
+</head>
+<body>
+<p>Stránka se přesunula na <a href="{{ r.to }}">novou adresu</a>.</p>
+</body>
+</html>

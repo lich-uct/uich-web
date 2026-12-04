@@ -1,0 +1,44 @@
+# Software a data (/vyzkum/software/). Odkazy se zobrazí v uvedeném pořadí.
+#   skupina   chemoinformatika | bioinformatika
+- nazev: QSPRpred
+  popis: Python knihovna pro tvorbu, trénování a nasazení modelů QSPR/QSAR. Vyvíjíme ji s Computational Drug Discovery, Universiteit Leiden.
+  odkazy:
+  - text: GitHub
+    url: https://github.com/CDDLeiden/QSPRPred
+  - text: 'Článek: J. Cheminform. 2024'
+    url: https://doi.org/10.1186/s13321-024-00908-y
+  skupina: chemoinformatika
+- nazev: DrugEx
+  popis: Hluboké učení a víceúčelové posilované učení (RNN, transformery) pro návrh nových látek podobných léčivům.
+  odkazy:
+  - text: GitHub
+    url: https://github.com/CDDLeiden/DrugEx
+  - text: 'Článek: J. Chem. Inf. Model. 2023'
+    url: https://doi.org/10.1021/acs.jcim.3c00434
+  skupina: chemoinformatika
+- nazev: GenUI
+  popis: Webová platforma a REST API pro generativní chemii, modely QSAR a průzkum chemického prostoru.
+  odkazy:
+  - text: GitHub
+    url: https://github.com/martin-sicho/genui
+  - text: 'Článek: J. Cheminform. 2021'
+    url: https://doi.org/10.1186/s13321-021-00550-y
+  skupina: chemoinformatika
+- nazev: FIP3
+  popis: Python knihovna pro hledání vztahů mezi strukturními motivy a biologickou aktivitou v chemických databázích pomocí bodové vzájemné informace.
+  odkazy:
+  - text: GitHub
+    url: https://github.com/cmeloi/fip3
+  - text: 'Článek: J. Cheminform. 2020'
+    url: https://doi.org/10.1186/s13321-020-00483-y
+  skupina: chemoinformatika
+- nazev: BioPhi
+  popis: Platforma pro návrh a humanizaci protilátek a hodnocení jejich „lidskosti“ pomocí hlubokého učení na přirozených repertoárech protilátek.
+  odkazy:
+  - text: Webová aplikace
+    url: https://biophi.dichlab.org/
+  - text: GitHub
+    url: https://github.com/Merck/BioPhi
+  - text: 'Článek: mAbs 2022'
+    url: https://doi.org/10.1080/19420862.2021.2020203
+  skupina: chemoinformatika

@@ -1,0 +1,850 @@
+# Publikace s afiliací ústavu. Nové záznamy přidávejte NAHORU, seznam se řadí podle roku automaticky.
+#   rok       rok vydání (podle něj se seskupuje)
+#   skupina   chemoinformatika | bioinformatika (práce mimo obě skupiny: řádek vynechte = „Další práce ústavu“)
+#   autori    všichni autoři ve tvaru "Příjmení, I.; Příjmení, I. J." oddělení středníkem a mezerou
+#             (na stránce se zobrazí první tři a „et al.“, hledá se ve všech)
+#   nazev     název práce
+#   casopis   zkratka časopisu (kurzívou)
+#   citace    ročník, číslo, strany, např. "2024, 64 (21), 8113–8122"
+#   doi       DOI bez https://doi.org/ (nebo místo něj „odkaz“ s celou adresou, např. na PDF)
+- rok: 2026
+  skupina: chemoinformatika
+  autori: McKenna, S. M.; Šícho, M.; van der Horst, C.; Maasland, J.; van der Nol, E.; Turco, G.; Bernatavicius, A.; van Westen, G. J.; Heitman, L. H.; Pomplun, S.
+  nazev: Automated Parallel Synthesis Accelerates Virtual Screening Hit Discovery
+  casopis: J. Am. Chem. Soc.
+  citace: '2026'
+  doi: 10.1021/jacs.6c05055
+- rok: 2026
+  skupina: chemoinformatika
+  autori: Fil, V.; van den Broek, R. L.; Šícho, M.; Čmelo, I.; Lorente, M. I. A.; Jespers, W.; van Westen, G. J. P.; Svozil, D.
+  nazev: Scaffold-based evaluation metrics for fair comparison of molecular generators
+  casopis: J. Cheminform.
+  citace: 2026, 18 (1)
+  doi: 10.1186/s13321-026-01213-6
+- rok: 2026
+  autori: Matoušková, E.; Cuker, M.; Lankaš, F.
+  nazev: Mechanical properties of DNA double-crossover motifs
+  casopis: bioRxiv (odesláno do časopisu)
+  citace: '2026'
+  doi: 10.64898/2026.04.10.717625
+- rok: 2026
+  skupina: chemoinformatika
+  autori: Saura, A.; Blahout, V.; Alpizar-Sosa, E. A.; Wen, H.; Reddy, A.; Prokopchuk, G.; Lukeš, J.; Kubátová, T.; Dehaen, W.; Rimpelová, S.; Kostygov, A. Y.; Perlíková, P.; Yurchenko, V.
+  nazev: Callunene, mitophagy, and flagellum removal in trypanosomatids
+  casopis: Int. J. Parasitol.
+  citace: 2026, 56 (4), 104757
+  doi: 10.1016/j.ijpara.2025.12.002
+- rok: 2026
+  skupina: chemoinformatika
+  autori: Javorská, Ž.; Volfová, T.; Faivre, J.; Dehaen, W.; Rimpelová, S.; Labíková, M.; Rösel, D.; Brábek, J.; Perlíková, P.
+  nazev: 'Design and Synthesis of Actin-Targeting 10-Phenoxy Cytochalasan Analogues: Balancing Cytotoxicity and Migrastatic Activity'
+  casopis: ACS Med. Chem. Lett.
+  citace: 2026, 17 (2), 409–415
+  doi: 10.1021/acsmedchemlett.5c00629
+- rok: 2026
+  skupina: chemoinformatika
+  autori: Herasymenko, O.; Silva, M.; Correy, G. J.; Abu-Saleh, A. A.-A. A.; Ackloo, S.; Arrowsmith, C.; Ashworth, A.; Ban, F.; Beck, H.; Bishop, K. P.; Bohórquez, H. J.; Bolotokova, A.; Breznik, M.; Chau, I.; Chen, Y.; Cherkasov, A.; Dehaen, W.; Della Corte, D.; Denzinger, K.; Doering, N. P.; Edfeldt, K.; Edwards, A.; Fayne, D.; Gentile, F.; Gibson, E.; Gokdemir, O.; Gunnarsson, A.; Günther, J.; Irwin, J. J.; Jensen, J. H.; Harding, R. J.; Hillisch, A.; Hoffer, L.; Hogner, A.; Hutchinson, A.; Kandwal, S.; Karlova, A.; Koirala, K.; Kotelnikov, S.; Kozakov, D.; Lee, J.; Lee, S.; Lessel, U.; Liu, S.; Liu, X.; Loppnau, P.; Meiler, J.; Moretti, R.; Moroz, Y. S.; Muvva, C.; Oprea, T. I.; Paige, B.; Pandit, A.; Park, K.; Poda, G.; Protopopov, M. V.; Pütter, V.; Ravichandran, R.; Rognan, D.; Rosta, E.; Sabnis, Y.; Scott, T.; Seitova, A.; Sharma, P.; Sindt, F.; Song, M.; Steinmann, C.; Stevens, R.; Talagayev, V.; Tararina, V. V.; Tarkhanova, O.; Tingey, D.; Trant, J. F.; Treleaven, D.; Tropsha, A.; Walters, P.; Wells, J.; Westermaier, Y.; Wolber, G.; Wortmann, L.; Zheng, S.; Fraser, J. S.; Schapira, M.
+  nazev: 'CACHE Challenge #3: Targeting the Nsp3 Macrodomain of SARS-CoV-2'
+  casopis: J. Chem. Inf. Model.
+  citace: 2026, 66 (3), 1566–1581
+  doi: 10.1021/acs.jcim.5c02441
+- rok: 2025
+  skupina: chemoinformatika
+  autori: Essa, K.; van der Dussen, K. N.; Yao, Y.; Bleijs, B.; Zacarias, N. V. O.; Heitman, L. H.; van Westen, G. J.; Jespers, W.; van der Es, D.; Šícho, M.
+  nazev: Combining AlphaFold with Focused Virtual Library Design in the Development of Novel CCR2 and CCR5 Antagonists
+  casopis: J. Chem. Inf. Model.
+  citace: '2025'
+  doi: 10.1021/acs.jcim.5c01596
+- rok: 2025
+  skupina: chemoinformatika
+  autori: Fülöp, J.; Šícho, M.; Dehaen, W.
+  nazev: 'TEMPL: A Template-Based Protein–Ligand Pose Prediction Baseline'
+  casopis: J. Chem. Inf. Model.
+  citace: '2025'
+  doi: 10.1021/acs.jcim.5c01985
+- rok: 2025
+  skupina: chemoinformatika
+  autori: Hassen, A. K.; Šícho, M.; van Aalst, Y. J.; Huizenga, M. C. W.; Reynolds, D. N. R.; Luukkonen, S.; Bernatavicius, A.; Clevert, D.-A.; Janssen, A. P. A.; van Westen, G. J. P.; Preuss, M.
+  nazev: 'Generate what you can make: achieving in-house synthesizability with readily available resources in de novo drug design'
+  casopis: J. Cheminform.
+  citace: '2025'
+  doi: 10.1186/s13321-024-00910-4
+- rok: 2025
+  autori: Slavníková, P.; Cuker, M.; Matoušková, E.; Čmelo, I.; Zgarbová, M.; Jurečka, P.; Lankaš, F.
+  nazev: 'Sequence-dependent shape and stiffness of DNA and RNA double helices: hexanucleotide scale and beyond'
+  casopis: J. Chem. Inf. Model.
+  citace: 2025, 65, 9208–9229
+  doi: 10.1021/acs.jcim.5c00576
+- rok: 2025
+  autori: Zahradka, I.; Petr, V.; Paces, J.; Zdychova, J.; Srbova, A.; Limberkova, R.; Suri, T.; Tichanek, F.; Husakova, D.; Jirincova, H.; Hradilova, M.; Striz, I.; Viklicky, O.
+  nazev: 'Low risk of prolonged SARS-CoV-2 shedding and molecular evolution in kidney transplant recipients during the Omicron era: A prospective observational study'
+  casopis: Am. J. Transplant.
+  citace: 2025, 25 (5), 1002–1012
+  doi: 10.1016/j.ajt.2024.11.031
+- rok: 2025
+  skupina: chemoinformatika
+  autori: Herasymenko, O.; Silva, M.; Abu-Saleh, A. A.-A. A.; Ahmad, A.; Alvarado-Huayhuaz, J.; Arce, O. E. A.; Armstrong, R. J.; Arrowsmith, C.; Bachta, K. E.; Beck, H.; Berta, D.; Bieniek, M. K.; Blay, V.; Bolotokova, A.; Bourne, P. E.; Breznik, M.; Brown, P. J.; Campbell, A. D. G.; Carosati, E.; Chau, I.; Cole, D. J.; Cree, B.; Dehaen, W.; Denzinger, K.; Dos Santos Machado, K.; Dunn, I.; Durai, P.; Edfeldt, K.; Edwards, A.; Fayne, D.; Felfoldi, D.; Friston, K.; Ghiabi, P.; Gibson, E.; Günther, J.; Gunnarsson, A.; Hillisch, A.; Houston, D. R.; Jensen, J. H.; Harding, R. J.; Harris, K. S.; Hoffer, L.; Hogner, A.; Horton, J. T.; Houliston, S.; Hultquist, J. F.; Hutchinson, A.; Irwin, J. J.; Jukič, M.; Kandwal, S.; Karlova, A.; Katis, V. L.; Kich, R. P.; Kireev, D.; Koes, D.; Inniss, N. L.; Lessel, U.; Liu, S.; Loppnau, P.; Lu, W.; Martino, S.; McGibbon, M.; Meiler, J.; Mettu, A.; Money-Kyrle, S.; Moretti, R.; Moroz, Y. S.; Muvva, C.; Newman, J. A.; Obendorf, L.; Paige, B.; Pandit, A.; Park, K.; Perveen, S.; Pirie, R.; Poda, G.; Protopopov, M.; Pütter, V.; Ricci, F.; Roper, N. J.; Rosta, E.; Rzhetskaya, M.; Sabnis, Y.; Satchell, K. J. F.; Schmitt Kremer, F.; Scott, T.; Seitova, A.; Steinmann, C.; Talagayev, V.; Tarkhanova, O. O.; Tatum, N. J.; Treleaven, D.; Velasque Werhli, A.; Walters, W. P.; Wang, X.; Wells, J.; Wells, G.; Westermaier, Y.; Wolber, G.; Wortmann, L.; Zhang, J.; Zhao, Z.; Zheng, S.; Schapira, M.
+  nazev: 'CACHE Challenge #2: Targeting the RNA Site of the SARS-CoV-2 Helicase Nsp13'
+  casopis: J. Chem. Inf. Model.
+  citace: 2025, 65 (13), 6884–6898
+  doi: 10.1021/acs.jcim.5c00535
+- rok: 2025
+  skupina: chemoinformatika
+  autori: Walaska, H.; Maryska, M.; Svobodova, L.; Dehaen, W.; Kuchar, M.
+  nazev: Heterocyclic Cathinones As Potential Schizophrenia Therapeutics
+  casopis: Int. J. Neuropsychopharmacol.
+  citace: 2025, 28 (Suppl. 1), i176–i177 (abstrakt)
+  doi: 10.1093/ijnp/pyae059.304
+- rok: 2025
+  autori: Engst, M.; Brokeš, M.; Čalounová, T.; Samusevich, R.; Bushuiev, R.; Bushuiev, A.; Chatpatanasiri, R.; Tajovská, A.; Akmeşe, S. M.; Perković, M.; Soldát, M.; Sivic, J.; Pluskal, T.
+  nazev: 'MARTS-DB: a database of mechanisms and reactions of terpene synthases'
+  casopis: BMC Bioinformatics
+  citace: 2025, 27 (1), 10
+  doi: 10.1186/s12859-025-06341-8
+- rok: 2025
+  autori: Kurfürst, J.; Volek, M.; Samusevich, R.; Pluskal, T.; Curtis, E. A.
+  nazev: Using structured libraries, selection, and machine learning to rapidly explore the sequence space of a fluorescent deoxyribozyme
+  casopis: Nucleic Acids Res.
+  citace: 2025, 53 (22), gkaf1348
+  doi: 10.1093/nar/gkaf1348
+- rok: 2025
+  autori: Kapustová, A.; Macášek, P.; Baďurová, B.; Melegová, J.; Rimpelová, S.; Kubovčiak, J.; Šáchová, J.; Hradilová, M.; Kolář, M.; Vítek, L.; Ruml, T.; Gbelcová, H.
+  nazev: In Vitro Investigation of Statin Effects on Genes Associated with Severe COVID-19 in Cancerous and Non-Cancerous Cells
+  casopis: Biomedicines
+  citace: 2025, 13 (7), 1714
+  doi: 10.3390/biomedicines13071714
+- rok: 2025
+  autori: Mlejnek, P.; Liška, F.; Šilhavý, J.; Večerková, K.; Šimáková, M.; Pravenec, M.; Kurtz, T. W.
+  nazev: Early reduction of skin potassium without sodium accumulation in the pathogenesis of salt sensitivity in primary aldosteronism
+  casopis: Front. Pharmacol.
+  citace: 2025, 16, 1575972
+  doi: 10.3389/fphar.2025.1575972
+- rok: 2025
+  autori: Pfeiferová, L.; Španko, M.; Šáchová, J.; Hradilová, M.; Pienta, K. J.; Valach, J.; Machoň, V.; Výmolová, B.; Šedo, A.; Bušek, P.; Szabo, P.; Lacina, L.; Gál, P.; Kolář, M.; Smetana, K.
+  nazev: The HOX code of human adult fibroblasts reflects their ectomesenchymal or mesodermal origin
+  casopis: Histochem. Cell Biol.
+  citace: 2025, 163 (1), 38
+  doi: 10.1007/s00418-025-02362-9
+- rok: 2025
+  autori: Park, B.; Nicaise, A. M.; Tsitsipatis, D.; Pirvan, L.; Zucha, D.; Munteanu, A.; Prasad, P.; De Novales, M. L. L.; Bulgaru, C.; Kollyfas, R.; Whitten, J.; Willis, C. M.; Culig, L.; Llewellyn, J.; Ionescu, R.-B.; Mekdad, M.; Simões-Abade, M. B. C.; Krzak, G.; Fan, J.; De, S.; Ellis, M. O.; Cubero, M. S.; Spathopoulou, A.; Peruzzotti-Jametti, L.; Leonardi, T.; Balmus, G.; Edenhofer, F.; Gorospe, M.; Valihrach, L.; Mohorianu, I.; Pluchino, S.; Beerman, I.
+  nazev: Integrated omics reveals disease-associated radial glia-like cells with epigenetically dysregulated interferon response in multiple sclerosis
+  casopis: Neuron
+  citace: 2025, 113 (24), 4158–4177.e10
+  doi: 10.1016/j.neuron.2025.09.022
+- rok: 2025
+  autori: Klassen, R. A.; Chytilova, S.; Arzhanov, I.; Zucha, D.; Rohlova, E.; Androvic, P.; Abaffy, P.; Urdzikova-Machova, L.; Kubista, M.; Romanyuk, N.; Valihrach, L.
+  nazev: Integrated multi-omics profiling uncovers miRNA-guided regulatory networks after spinal cord injury in rats
+  casopis: Mol. Ther. Nucleic Acids
+  citace: 2025, 36 (4), 102746
+  doi: 10.1016/j.omtn.2025.102746
+- rok: 2024
+  skupina: chemoinformatika
+  autori: van den Maagdenberg, H. W.; Šícho, M.; Araripe, D. A.; Luukkonen, S.; Schoenmaker, L.; Jespers, M.; Béquignon, O. J. M.; González, M. G.; van den Broek, R. L.; Bernatavicius, A.; van Hasselt, J. G. C.; van der Graaf, P. H.; van Westen, G. J. P.
+  nazev: 'QSPRpred: a Flexible Open-Source Quantitative Structure-Property Relationship Modelling Tool'
+  casopis: J. Cheminform.
+  citace: '2024'
+  doi: 10.1186/s13321-024-00908-y
+- rok: 2024
+  skupina: chemoinformatika
+  autori: Hunklinger, A.; Hartog, P.; Šícho, M.; Godin, G.; Tetko, I. V.
+  nazev: The openOCHEM consensus model is the best-performing open-source predictive model in the First EUOS/SLAS joint compound solubility challenge
+  casopis: SLAS Discovery
+  citace: '2024'
+  doi: 10.1016/j.slasd.2024.01.005
+- rok: 2024
+  skupina: chemoinformatika
+  autori: Agea, M.; Čmelo, I.; Dehaen, W.; Chen, Y.; Kirchmair, J.; Sedlák, D.; Bartůněk, P.; Šícho, M.; Svozil, D.
+  nazev: 'Chemical space exploration with Molpher: Generating and assessing a glucocorticoid receptor ligand library'
+  casopis: Mol. Inform.
+  citace: '2024'
+  doi: 10.1002/minf.202300316
+- rok: 2024
+  skupina: chemoinformatika
+  autori: Bernatavicius, A.; Šícho, M.; Janssen, A.; Hassen, A.; Preuss, M.; van Westen, G.
+  nazev: 'AlphaFold Meets De Novo Drug Design: Leveraging Structural Protein Information in Multitarget Molecular Generative Models'
+  casopis: J. Chem. Inf. Model.
+  citace: 2024, 64 (21), 8113–8122
+  doi: 10.1021/acs.jcim.4c00309
+- rok: 2024
+  autori: Dohnalová, H.; Matoušková, E.; Lankaš, F.
+  nazev: Temperature-dependent elasticity of DNA, RNA and hybrid double helices
+  casopis: Biophys. J.
+  citace: 2024, 123, 572–583
+  doi: 10.1016/j.bpj.2024.01.032
+- rok: 2024
+  autori: Dohnalová, H.; Seifert, M.; Matoušková, E.; Klein, M.; Papini, F. S.; Lipfert, J.; Dulin, D.; Lankaš, F.
+  nazev: Temperature-dependent twist of double-stranded RNA probed by magnetic tweezer experiments and molecular dynamics simulations
+  casopis: J. Phys. Chem. B
+  citace: 2024, 128, 664–675
+  doi: 10.1021/acs.jpcb.3c06280
+- rok: 2024
+  autori: Zucha, D.; Abaffy, P.; Kirdajova, D.; Jirak, D.; Kubista, M.; Anderova, M.; Valihrach, L.
+  nazev: Spatiotemporal transcriptomic map of glial cell response in a mouse model of acute brain ischemia
+  casopis: Proc. Natl. Acad. Sci. U.S.A.
+  citace: 2024, 121 (46), e2404203121
+  doi: 10.1073/pnas.2404203121
+- rok: 2024
+  autori: Valihrach, L.; Zucha, D.; Abaffy, P.; Kubista, M.
+  nazev: A practical guide to spatial transcriptomics
+  casopis: Mol. Aspects Med.
+  citace: 2024, 97, 101276
+  doi: 10.1016/j.mam.2024.101276
+- rok: 2024
+  autori: Dostálková, A.; Křížová, I.; Junková, P.; Racková, J.; Kapisheva, M.; Novotný, R.; Danda, M.; Zvonařová, K.; Šinkovec, L.; Večerková, K.; Bednářová, L.; Ruml, T.; Rumlová, M.
+  nazev: Unveiling the DHX15-G-patch interplay in retroviral RNA packaging
+  casopis: Proc. Natl. Acad. Sci. U.S.A.
+  citace: 2024, 121 (40), e2407990121
+  doi: 10.1073/pnas.2407990121
+- rok: 2024
+  autori: Durydivka, O.; Gazdarica, M.; Vecerkova, K.; Radenkovic, S.; Blahos, J.
+  nazev: Multiple Sgip1 splice variants inhibit cannabinoid receptor 1 internalization
+  casopis: Gene
+  citace: 2024, 892, 147851
+  doi: 10.1016/j.gene.2023.147851
+- rok: 2024
+  autori: Gbelcová, H.; Rimpelová, S.; Jariabková, A.; Macášek, P.; Priščáková, P.; Ruml, T.; Šáchová, J.; Kubovčiak, J.; Kolář, M.; Vítek, L.
+  nazev: Highly variable biological effects of statins on cancer, non-cancer, and stem cells in vitro
+  casopis: Sci. Rep.
+  citace: 2024, 14 (1), 11830
+  doi: 10.1038/s41598-024-62615-w
+- rok: 2024
+  autori: Vostrosablin, N.; Lim, S.; Gopal, P.; Brazdilova, K.; Parajuli, S.; Wei, X.; Gromek, A.; Prihoda, D.; Spale, M.; Muzdalo, A.; Greig, J.; Yeo, C.; Wardyn, J.; Mejzlik, P.; Henry, B.; Partridge, A. W.; Bitton, D. A.
+  nazev: mRNAid, an open-source platform for therapeutic mRNA design and optimization strategies
+  casopis: NAR Genom. Bioinform.
+  citace: 2024, 6 (1), lqae028
+  doi: 10.1093/nargab/lqae028
+- rok: 2023
+  skupina: chemoinformatika
+  autori: Šícho, M.; Luukkonen, S.; van den Maagdenberg, H.; Schoenmaker, L.; Béquignon, O.; van Westen, G.
+  nazev: 'DrugEx: Deep Learning Models and Tools for Exploration of Drug-Like Chemical Space'
+  casopis: J. Chem. Inf. Model.
+  citace: 2023, 63 (12), 3629–3636
+  doi: 10.1021/acs.jcim.3c00434
+- rok: 2023
+  autori: Matoušková, E.; Lankaš, F.
+  nazev: DNA stále trochu záhadná
+  casopis: Vesmír
+  citace: 2023, 102 (4), 220–223
+- rok: 2023
+  autori: Brazdilova, K.; Prihoda, D.; Ton, Q.; Klock, H.; Bitton, D. A.
+  nazev: TraceTrack, an open-source software for batch processing, alignment and visualization of sanger sequencing chromatograms
+  casopis: Bioinform. Adv.
+  citace: 2023, 3 (1), vbad083
+  doi: 10.1093/bioadv/vbad083
+- rok: 2023
+  autori: Stokowska, A.; Aswendt, M.; Zucha, D.; Lohmann, S.; Wieters, F.; Morán Suarez, J.; Atkins, A. L.; Li, Y.; Miteva, M.; Lewin, J.; Wiedermann, D.; Diedenhofen, M.; Torinsson Naluai, Å.; Abaffy, P.; Valihrach, L.; Kubista, M.; Hoehn, M.; Pekny, M.; Pekna, M.
+  nazev: Complement C3a treatment accelerates recovery after stroke via modulation of astrocyte reactivity and cortical connectivity
+  casopis: J. Clin. Invest.
+  citace: 2023, 133 (10), e162253
+  doi: 10.1172/jci162253
+- rok: 2023
+  autori: Filipi, T.; Matusova, Z.; Abaffy, P.; Vanatko, O.; Tureckova, J.; Benesova, S.; Kubiskova, M.; Kirdajova, D.; Zahumensky, J.; Valihrach, L.; Anderova, M.
+  nazev: Cortical glia in SOD1(G93A) mice are subtly affected by ALS-like pathology
+  casopis: Sci. Rep.
+  citace: 2023, 13 (1), 6538
+  doi: 10.1038/s41598-023-33608-y
+- rok: 2023
+  autori: Mandys, V.; Popov, A.; Gürlich, R.; Havránek, J.; Pfeiferová, L.; Kolář, M.; Vránová, J.; Smetana, K.; Lacina, L.; Szabo, P.
+  nazev: Expression of Selected miRNAs in Normal and Cancer-Associated Fibroblasts and in BxPc3 and MIA PaCa-2 Cell Lines of Pancreatic Ductal Adenocarcinoma
+  casopis: Int. J. Mol. Sci.
+  citace: 2023, 24 (4), 3617
+  doi: 10.3390/ijms24043617
+- rok: 2023
+  autori: Neřoldová, M.; Ciara, E.; Slatinská, J.; Fraňková, S.; Lišková, P.; Kotalová, R.; Globinovská, J.; Šafaříková, M.; Pfeiferová, L.; Zůnová, H.; Mrázová, L.; Stránecký, V.; Vrbacká, A.; Fabián, O.; Sticová, E.; Skanderová, D.; Šperl, J.; Kalousová, M.; Zima, T.; Macek, M.; Pawlowska, J.; Knisely, A. S.; Kmoch, S.; Jirsa, M.
+  nazev: Exome sequencing reveals IFT172 variants in patients with non-syndromic cholestatic liver disease
+  casopis: PLoS One
+  citace: 2023, 18 (7), e0288907
+  doi: 10.1371/journal.pone.0288907
+- rok: 2023
+  autori: Kubovčiak, J.; Kolář, M.; Novotný, J.
+  nazev: 'Scdrake: a reproducible and scalable pipeline for scRNA-seq data analysis'
+  casopis: Bioinform. Adv.
+  citace: 2023, 3 (1), vbad089
+  doi: 10.1093/bioadv/vbad089
+- rok: 2022
+  autori: Matoušková, E.; Dršata, T.; Pfeifferová, L.; Šponer, J.; Réblová, K.; Lankaš, F.
+  nazev: RNA kink-turns are highly anisotropic with respect to lateral displacement of the flanking stems
+  casopis: Biophys. J.
+  citace: 2022, 121, 705–714
+  doi: 10.1016/j.bpj.2022.01.025
+- rok: 2022
+  autori: Strnadová, K.; Pfeiferová, L.; Přikryl, P.; Dvořánková, B.; Vlčák, E.; Frýdlová, J.; Vokurka, M.; Novotný, J.; Šáchová, J.; Hradilová, M.; Brábek, J.; Šmigová, J.; Rösel, D.; Smetana, K.; Kolář, M.; Lacina, L.
+  nazev: Exosomes produced by melanoma cells significantly influence the biological properties of normal and cancer-associated fibroblasts
+  casopis: Histochem. Cell Biol.
+  citace: 2022, 157 (2), 153–172
+  doi: 10.1007/s00418-021-02052-2
+- rok: 2022
+  skupina: chemoinformatika
+  autori: Štefková-Mazochová, K.; Danda, H.; Dehaen, W.; Jurásek, B.; Šíchová, K.; Pinterová-Leca, N.; Mazoch, V.; Krausová, B. H.; Kysilov, B.; Smejkalová, T.; Vyklický, L.; Kohout, M.; Hájková, K.; Svozil, D.; Horsley, R. R.; Kuchař, M.; Páleníček, T.
+  nazev: Pharmacokinetic, pharmacodynamic, and behavioural studies of deschloroketamine in Wistar rats
+  casopis: Br. J. Pharmacol.
+  citace: 2022, 179 (1), 65–83
+  doi: 10.1111/bph.15680
+- rok: 2022
+  skupina: chemoinformatika
+  autori: Prihoda, D.; Maamary, J.; Waight, A.; Juan, V.; Fayadat-Dilman, L.; Svozil, D.; Bitton, D. A.
+  nazev: 'BioPhi: A platform for antibody design, humanization, and humanness evaluation based on natural antibody repertoires and deep learning'
+  casopis: mAbs
+  citace: 2022, 14 (1), 2020203
+  doi: 10.1080/19420862.2021.2020203
+- rok: 2022
+  skupina: chemoinformatika
+  autori: Juza, R.; Vojtechova, I.; Stefkova-Mazochova, K.; Dehaen, W.; Petrasek, T.; Prchal, L.; Kobrlova, T.; Janousek, J.; Vlcek, P.; Mezeiova, E.; Svozil, D.; Karasova, J. Z.; Pejchal, J.; Stark, H.; Satala, G.; Bojarski, A. J.; Kubacka, M.; Mogilski, S.; Randakova, A.; Musilek, K.; Soukup, O.; Korabecny, J.
+  nazev: Novel D2/5-HT receptor modulators related to cariprazine with potential implication to schizophrenia treatment
+  casopis: Eur. J. Med. Chem.
+  citace: 2022, 232, 114193
+  doi: 10.1016/j.ejmech.2022.114193
+- rok: 2022
+  skupina: chemoinformatika
+  autori: Baylon, J. L.; Ursu, O.; Muzdalo, A.; Wassermann, A. M.; Adams, G. L.; Spale, M.; Mejzlik, P.; Gromek, A.; Pisarenko, V.; Hancharyk, D.; Jenkins, E.; Bednar, D.; Chang, C.; Clarova, K.; Glick, M.; Bitton, D. A.
+  nazev: 'PepSeA: Peptide Sequence Alignment and Visualization Tools to Enable Lead Optimization'
+  casopis: J. Chem. Inf. Model.
+  citace: 2022, 62 (5), 1259–1267
+  doi: 10.1021/acs.jcim.1c01360
+- rok: 2022
+  autori: Šimonová, A.; Romanská, V.; Benoni, B.; Škubník, K.; Šmerdová, L.; Procházková, M.; Spustová, K.; Moravčík, O.; Gahurova, L.; Pačes, J.; Plevka, P.; Cahová, H.
+  nazev: Honeybee Iflaviruses Pack Specific tRNA Fragments from Host Cells in Their Virions
+  casopis: ChemBioChem
+  citace: 2022, 23 (17), e202200281
+  doi: 10.1002/cbic.202200281
+- rok: 2022
+  autori: Valihrach, L.; Matusova, Z.; Zucha, D.; Klassen, R.; Benesova, S.; Abaffy, P.; Kubista, M.; Anderova, M.
+  nazev: Recent advances in deciphering oligodendrocyte heterogeneity with single-cell transcriptomics
+  casopis: Front. Cell. Neurosci.
+  citace: 2022, 16, 1025012
+  doi: 10.3389/fncel.2022.1025012
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Šícho, M.; Liu, X.; Svozil, D.; van Westen, G. J. P.
+  nazev: 'GenUI: interactive and extensible open source software platform for de novo molecular generation and cheminformatics'
+  casopis: J. Cheminform.
+  citace: '2021'
+  doi: 10.1186/s13321-021-00550-y
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Plonka, W.; Stork, C.; Šícho, M.; Kirchmair, J.
+  nazev: 'CYPlebrity: Machine learning models for the prediction of inhibitors of cytochrome P450 enzymes'
+  casopis: Bioorg. Med. Chem.
+  citace: '2021'
+  doi: 10.1016/j.bmc.2021.116388
+- rok: 2021
+  skupina: chemoinformatika
+  autori: de Bruyn Kops, C.; Šícho, M.; Mazzolari, A.; Kirchmair, J.
+  nazev: 'GLORYx: Prediction of the Metabolites Resulting from Phase 1 and Phase 2 Biotransformations of Xenobiotics'
+  casopis: Chem. Res. Toxicol.
+  citace: 2021, 34 (2), 286–299
+  doi: 10.1021/acs.chemrestox.0c00224
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Čmelo, I.; Voršilák, M.; Svozil, D.
+  nazev: Profiling and analysis of chemical compounds using pointwise mutual information
+  casopis: J. Cheminform.
+  citace: 2021, 13 (1), 3
+  doi: 10.1186/s13321-020-00483-y
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Wilm, A.; Norinder, U.; Agea, M. I.; de Bruyn Kops, C.; Stork, C.; Kühnl, J.; Kirchmair, J.
+  nazev: 'Skin Doctor CP: Conformal Prediction of the Skin Sensitization Potential of Small Organic Molecules'
+  casopis: Chem. Res. Toxicol.
+  citace: 2021, 34 (2), 330–344
+  doi: 10.1021/acs.chemrestox.0c00253
+- rok: 2021
+  autori: Dohnalová, H.; Lankaš, F.
+  nazev: Deciphering the mechanical properties of B-DNA duplex
+  casopis: WIREs Comput. Mol. Sci.
+  citace: 2021, e1575
+  doi: 10.1002/wcms.1575
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Karlova, A.; Dehaen, W.; Svozil, D.
+  nazev: Molecular Fingerprint VAE
+  casopis: ICML 2021, Workshop on Computational Biology
+  citace: 2021 (konferenční příspěvek)
+  odkaz: https://icml-compbio.github.io/2021/papers/WCBICML2021_paper_49.pdf
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Karlova, A.; Dehaen, W.; Penciu, A.
+  nazev: How to Reward Your Drug Agent?
+  casopis: NeurIPS 2021, Workshop on Deep Generative Models and Downstream Applications
+  citace: 2021 (konferenční příspěvek)
+  odkaz: https://openreview.net/pdf?id=aJt1LUxUIqB
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Hiraga, K.; Mejzlik, P.; Marcisin, M.; Vostrosablin, N.; Gromek, A.; Arnold, J.; Wiewiora, S.; Svarba, R.; Prihoda, D.; Clarova, K.; Klempir, O.; Navratil, J.; Tupa, O.; Vazquez-Otero, A.; Walas, M. W.; Holy, L.; Spale, M.; Kotowski, J.; Dzamba, D.; Temesi, G.; Russell, J. H.; Marshall, N. M.; Murphy, G. S.; Bitton, D. A.
+  nazev: Mutation Maker, An Open Source Oligo Design Platform for Protein Engineering
+  casopis: ACS Synth. Biol.
+  citace: 2021, 10 (2), 357–370
+  doi: 10.1021/acssynbio.0c00542
+- rok: 2021
+  autori: Moudra, A.; Niederlova, V.; Novotny, J.; Schmiedova, L.; Kubovciak, J.; Matejkova, T.; Drobek, A.; Pribikova, M.; Stopkova, R.; Cizkova, D.; Neuwirth, A.; Michalik, J.; Krizova, K.; Hudcovic, T.; Kolar, M.; Kozakova, H.; Kreisinger, J.; Stopka, P.; Stepanek, O.
+  nazev: Phenotypic and Clonal Stability of Antigen-Inexperienced Memory-like T Cells across the Genetic Background, Hygienic Status, and Aging
+  casopis: J. Immunol.
+  citace: 2021, 206 (9), 2109–2121
+  doi: 10.4049/jimmunol.2001028
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Maryška, M.; Svobodová, L.; Dehaen, W.; Hrabinová, M.; Rumlová, M.; Soukup, O.; Kuchař, M.
+  nazev: Heterocyclic Cathinones as Inhibitors of Kynurenine Aminotransferase II – Design, Synthesis, and Evaluation
+  casopis: Pharmaceuticals
+  citace: 2021, 14 (12), 1291
+  doi: 10.3390/ph14121291
+- rok: 2021
+  autori: Novák, Š.; Kolář, M.; Szabó, A.; Vernerová, Z.; Lacina, L.; Strnad, H.; Šáchová, J.; Hradilová, M.; Havránek, J.; Španko, M.; Čoma, M.; Urban, L.; Kaňuchová, M.; Melegová, N.; Gürlich, R.; Dvořák, J.; Smetana, K.; Gál, P.; Szabo, P.
+  nazev: Desmoplastic Crosstalk in Pancreatic Ductal Adenocarcinoma Is Reflected by Different Responses of Panc-1, MIAPaCa-2, PaTu-8902, and CAPAN-2 Cell Lines to Cancer-associated/Normal Fibroblasts
+  casopis: Cancer Genomics Proteomics
+  citace: 2021, 18 (3), 221–243
+  doi: 10.21873/cgp.20254
+- rok: 2021
+  skupina: chemoinformatika
+  autori: Juza, R.; Stefkova, K.; Dehaen, W.; Randakova, A.; Petrasek, T.; Vojtechova, I.; Kobrlova, T.; Pulkrabkova, L.; Muckova, L.; Mecava, M.; Prchal, L.; Mezeiova, E.; Musilek, K.; Soukup, O.; Korabecny, J.
+  nazev: Synthesis and In Vitro Evaluation of Novel Dopamine Receptor D2 3,4-dihydroquinolin-2(1H)-one Derivatives Related to Aripiprazole
+  casopis: Biomolecules
+  citace: 2021, 11 (9), 1262
+  doi: 10.3390/biom11091262
+- rok: 2021
+  autori: Přerovská, T.; Pavlů, A.; Hancharyk, D.; Rodionova, A.; Vavříková, A.; Spiwok, V.
+  nazev: Structural Basis of the Function of Yariv Reagent – An Important Tool to Study Arabinogalactan Proteins
+  casopis: Front. Mol. Biosci.
+  citace: 2021, 8, 682858
+  doi: 10.3389/fmolb.2021.682858
+- rok: 2021
+  autori: Tureckova, J.; Kamenicka, M.; Kolenicova, D.; Filipi, T.; Hermanova, Z.; Kriska, J.; Meszarosova, L.; Pukajova, B.; Valihrach, L.; Androvic, P.; Zucha, D.; Chmelova, M.; Vargova, L.; Anderova, M.
+  nazev: Compromised Astrocyte Swelling/Volume Regulation in the Hippocampus of the Triple Transgenic Mouse Model of Alzheimer's Disease
+  casopis: Front. Aging Neurosci.
+  citace: 2021, 13, 783120
+  doi: 10.3389/fnagi.2021.783120
+- rok: 2021
+  autori: Zucha, D.; Kubista, M.; Valihrach, L.
+  nazev: 'Tutorial: Guidelines for Single-Cell RT-qPCR'
+  casopis: Cells
+  citace: 2021, 10 (10), 2607
+  doi: 10.3390/cells10102607
+- rok: 2021
+  autori: Kirdajova, D.; Valihrach, L.; Valny, M.; Kriska, J.; Krocianova, D.; Benesova, S.; Abaffy, P.; Zucha, D.; Klassen, R.; Kolenicova, D.; Honsa, P.; Kubista, M.; Anderova, M.
+  nazev: Transient astrocyte-like NG2 glia subpopulation emerges solely following permanent brain ischemia
+  casopis: Glia
+  citace: 2021, 69 (11), 2658–2681
+  doi: 10.1002/glia.24064
+- rok: 2020
+  skupina: chemoinformatika
+  autori: Prihoda, D.; Maritz, J. M.; Klempir, O.; Dzamba, D.; Woelk, C. H.; Hazuda, D. J.; Bitton, D. A.; Hannigan, G. D.
+  nazev: The application potential of machine learning and genomics for understanding natural product diversity, chemistry, and therapeutic translatability
+  casopis: Nat. Prod. Rep.
+  citace: '2020'
+  doi: 10.1039/d0np00055h
+- rok: 2020
+  skupina: chemoinformatika
+  autori: Jurásek, B.; Čmelo, I.; Svoboda, J.; Čejka, J.; Svozil, D.; Kuchař, M.
+  nazev: 'New psychoactive substances on dark web markets: from deal solicitation to forensic analysis of purchased substances'
+  casopis: Drug Test. Anal.
+  citace: 2020, 13 (1), 156–168
+  doi: 10.1002/dta.2901
+- rok: 2020
+  skupina: chemoinformatika
+  autori: Jurásek, B.; Bartůněk, V.; Huber, Š.; Fagan, P.; Setnička, V.; Králík, F.; Dehaen, W.; Svozil, D.; Kuchař, M.
+  nazev: Can X-Ray Powder Diffraction Be a Suitable Forensic Method for Illicit Drug Identification?
+  casopis: Front. Chem.
+  citace: 2020, 8, 499
+  doi: 10.3389/fchem.2020.00499
+- rok: 2020
+  skupina: chemoinformatika
+  autori: Stork, C.; Embruch, G.; Šícho, M.; de Bruyn Kops, C.; Chen, Y.; Svozil, D.; Kirchmair, J.
+  nazev: 'NERDD: a web portal providing access to in silico tools for drug discovery'
+  casopis: Bioinformatics
+  citace: 2020, 36 (4), 1291–1292
+  doi: 10.1093/bioinformatics/btz695
+- rok: 2020
+  skupina: chemoinformatika
+  autori: Voršilák, M.; Kolář, M.; Čmelo, I.; Svozil, D.
+  nazev: 'SYBA: Bayesian estimation of synthetic accessibility of organic compounds'
+  casopis: J. Cheminform.
+  citace: 2020, 12, 35
+  doi: 10.1186/s13321-020-00439-2
+- rok: 2020
+  skupina: chemoinformatika
+  autori: Cortés-Ciriano, I.; Škuta, C.; Bender, A.; Svozil, D.
+  nazev: 'QSAR-derived affinity fingerprints (part 2): modeling performance for potency prediction'
+  casopis: J. Cheminform.
+  citace: 2020, 12, 41
+  doi: 10.1186/s13321-020-00444-5
+- rok: 2020
+  skupina: chemoinformatika
+  autori: Škuta, C.; Cortés-Ciriano, I.; Dehaen, W.; Kříž, P.; van Westen, G. J. P.; Tetko, I. V.; Bender, A.; Svozil, D.
+  nazev: 'QSAR-derived affinity fingerprints (part 1): fingerprint construction and modeling performance for similarity searching, bioactivity classification and scaffold hopping'
+  casopis: J. Cheminform.
+  citace: 2020, 12, 39
+  doi: 10.1186/s13321-020-00443-6
+- rok: 2020
+  autori: Matoušková, E.; Bignon, E.; Claerbout, V.; Dršata, T.; Gillet, N.; Monari, A.; Dumont, E.; Lankaš, F.
+  nazev: Impact of the nucleosome histone core on the structure and dynamics of DNA containing pyrimidine-pyrimidone (6-4) photoproduct
+  casopis: J. Chem. Theory Comput.
+  citace: 2020, 16, 5972–5981
+  doi: 10.1021/acs.jctc.0c00593
+- rok: 2020
+  autori: Dohnalová, H.; Dršata, T.; Šponer, J.; Zacharias, M.; Lipfert, J.; Lankaš, F.
+  nazev: 'Compensatory Mechanisms in Temperature Dependence of DNA Double Helical Structure: Bending and Elongation'
+  casopis: J. Chem. Theory Comput.
+  citace: 2020, 16, 2857–2863
+  doi: 10.1021/acs.jctc.0c00037
+- rok: 2020
+  autori: Lankaš, F.
+  nazev: 'Simple, But Not Too Simple: Modeling the Dynamics of DNA and RNA Buckling'
+  casopis: Biophys. J.
+  citace: 2020, 118, 1514–1516
+  doi: 10.1016/j.bpj.2020.02.021
+- rok: 2020
+  autori: Rosen, A.; Skoumalová, H.; Znamenáček, J.
+  nazev: Víceslovné lexémy v syntaktickém kontextu
+  casopis: Studie z aplikované lingvistiky
+  citace: 2020 (2), 63–84
+  odkaz: http://hdl.handle.net/20.500.11956/123090
+- rok: 2020
+  autori: Novotný, J.; Strnadová, K.; Dvořánková, B.; Kocourková, Š.; Jakša, R.; Dundr, P.; Pačes, V.; Smetana, K.; Kolář, M.; Lacina, L.
+  nazev: Single-Cell RNA Sequencing Unravels Heterogeneity of the Stromal Niche in Cutaneous Melanoma Heterogeneous Spheroids
+  casopis: Cancers
+  citace: 2020, 12 (11), 3324
+  doi: 10.3390/cancers12113324
+- rok: 2020
+  autori: Novotný, J.; Bandúrová, V.; Strnad, H.; Chovanec, M.; Hradilová, M.; Šáchová, J.; Šteffl, M.; Grušanović, J.; Kodet, R.; Pačes, V.; Lacina, L.; Smetana, K.; Plzák, J.; Kolář, M.; Vomastek, T.
+  nazev: Analysis of HPV-Positive and HPV-Negative Head and Neck Squamous Cell Carcinomas and Paired Normal Mucosae Reveals Cyclin D1 Deregulation and Compensatory Effect of Cyclin D2
+  casopis: Cancers
+  citace: 2020, 12 (4), 792
+  doi: 10.3390/cancers12040792
+- rok: 2020
+  autori: Marková, I.; Koníčková, R.; Vaňková, K.; Leníček, M.; Kolář, M.; Strnad, H.; Hradilová, M.; Šáchová, J.; Rasl, J.; Klímová, Z.; Vomastek, T.; Němečková, I.; Nachtigal, P.; Vítek, L.
+  nazev: Anti-angiogenic effects of the blue-green alga Arthrospira platensis on pancreatic cancer
+  casopis: J. Cell. Mol. Med.
+  citace: 2020, 24 (4), 2402–2415
+  doi: 10.1111/jcmm.14922
+- rok: 2020
+  autori: Červenka, J.; Tylečková, J.; Kupcová Skalníková, H.; Vodičková Kepková, K.; Poliakh, I.; Valeková, I.; Pfeiferová, L.; Kolář, M.; Vaškovičová, M.; Pánková, T.; Vodička, P.
+  nazev: Proteomic Characterization of Human Neural Stem Cells and Their Secretome During in vitro Differentiation
+  casopis: Front. Cell. Neurosci.
+  citace: 2020, 14, 612560
+  doi: 10.3389/fncel.2020.612560
+- rok: 2019
+  skupina: chemoinformatika
+  autori: Hannigan, G. D.; Prihoda, D.; Palicka, A.; Soukup, J.; Klempir, O.; Rampula, L.; Durcak, J.; Wurst, M.; Kotowski, J.; Chang, D.; Wang, R.; Piizzi, G.; Temesi, G.; Hazuda, D. J.; Woelk, C. H.; Bitton, D. A.
+  nazev: A deep learning genome-mining strategy for biosynthetic gene cluster prediction
+  casopis: Nucleic Acids Res.
+  citace: 2019, 47 (18), e110
+  doi: 10.1093/nar/gkz654
+- rok: 2019
+  skupina: chemoinformatika
+  autori: de Bruyn Kops, C.; Stork, C.; Šícho, M.; Kochev, N.; Svozil, D.; Jeliazkova, N.; Kirchmair, J.
+  nazev: 'GLORY: Generator of the Structures of Likely Cytochrome P450 Metabolites Based on Predicted Sites of Metabolism'
+  casopis: Front. Chem.
+  citace: 2019, 7, 402
+  doi: 10.3389/fchem.2019.00402
+- rok: 2019
+  skupina: chemoinformatika
+  autori: Stork, C.; Chen, Y.; Šícho, M.; Kirchmair, J.
+  nazev: 'Hit Dexter 2.0: Machine-Learning Models for the Prediction of Frequent Hitters'
+  casopis: J. Chem. Inf. Model.
+  citace: 2019, 59 (3), 1030–1043
+  doi: 10.1021/acs.jcim.8b00677
+- rok: 2019
+  skupina: chemoinformatika
+  autori: Šícho, M.; Stork, C.; Mazzolari, A.; de Bruyn Kops, C.; Pedretti, A.; Testa, B.; Vistoli, G.; Svozil, D.; Kirchmair, J.
+  nazev: 'FAME 3: Predicting the Sites of Metabolism in Synthetic Compounds and Natural Products for Phase 1 and Phase 2 Metabolic Enzymes'
+  casopis: J. Chem. Inf. Model.
+  citace: 2019, 59 (8), 3400–3412
+  doi: 10.1021/acs.jcim.9b00376
+- rok: 2018
+  skupina: chemoinformatika
+  autori: Stork, C.; Wagner, J.; Friedrich, N.-O.; de Bruyn Kops, C.; Šícho, M.; Kirchmair, J.
+  nazev: 'Hit Dexter: A Machine-Learning Model for the Prediction of Frequent Hitters'
+  casopis: ChemMedChem
+  citace: 2018, 13 (6), 564–571
+  doi: 10.1002/cmdc.201700673
+- rok: 2018
+  skupina: chemoinformatika
+  autori: Voršilák, M.; Svozil, D.
+  nazev: 'Comment on “The power metric: a new statistically robust enrichment-type metric for virtual screening applications with early recovery capability”'
+  casopis: J. Cheminform.
+  citace: 2018, 10, 13
+  doi: 10.1186/s13321-018-0267-x
+- rok: 2018
+  skupina: chemoinformatika
+  autori: Schneider, B.; Božíková, P.; Nečasová, I.; Čech, P.; Svozil, D.; Černý, J.
+  nazev: A DNA structural alphabet provides new insight into DNA flexibility
+  casopis: Acta Cryst. D
+  citace: 2018, 74, 52–64
+  doi: 10.1107/S2059798318000050
+- rok: 2018
+  autori: Kriegel, F.; Matek, C.; Dršata, T.; Kulenkampff, K.; Tschirpke, S.; Zacharias, M.; Lankaš, F.; Lipfert, J.
+  nazev: The temperature dependence of the helical twist of DNA
+  casopis: Nucleic Acids Res.
+  citace: 2018, 46, 7998–8009
+  doi: 10.1093/nar/gky599
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Svozil, D.; Bartůněk, P.
+  nazev: Computer Design of Drugs – Revaluated or Usable Helpers? (úvodník zvláštního čísla Chemických listů věnovaného počítačovému návrhu léčiv)
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 709
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Jirát, J.; Svozil, D.
+  nazev: Linear Representation of Chemical Structures
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 710–715
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Novotný, J.; Svozil, D.
+  nazev: Characterization and Similarity Measurement of Molecules Using Molecular Descriptors
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 716–723
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Čmelo, I.; Svozil, D.
+  nazev: Chemical Space
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 724–730
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Svozil, D.
+  nazev: Virtual Screening
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 738–746
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Škuta, C.; Svozil, D.
+  nazev: QSAR – Modelling of Quantitative Relations between Structure and Activity of Chemical Compounds
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 747–753
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Šícho, M.; Svozil, D.
+  nazev: Molecular Docking as a Tool to Virtually Develop Drugs
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 754–759
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Voršilák, M.; Svozil, D.
+  nazev: Estimation of Synthetic Accessibility during Computational Drug Design
+  casopis: Chem. Listy
+  citace: 2017, 111 (11), 760–765
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Schneider, B.; Božíková, P.; Čech, P.; Svozil, D.; Černý, J.
+  nazev: A DNA Structural Alphabet Distinguishes Structural Features of DNA Bound to Regulatory Proteins and in the Nucleosome Core Particle
+  casopis: Genes
+  citace: 2017, 8 (10), 278
+  doi: 10.3390/genes8100278
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Šícho, M.; de Bruyn Kops, C.; Stork, C.; Svozil, D.; Kirchmair, J.
+  nazev: 'FAME 2: Simple and Effective Machine Learning Model of Cytochrome P450 Regioselectivity'
+  casopis: J. Chem. Inf. Model.
+  citace: 2017, 57 (8), 1832–1846
+  doi: 10.1021/acs.jcim.7b00250
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Škuta, C.; Popr, M.; Muller, T.; Jindřich, J.; Kahle, M.; Sedlák, D.; Svozil, D.; Bartůněk, P.
+  nazev: 'Probes & Drugs portal: an interactive, open data resource for chemical biology'
+  casopis: Nat. Methods
+  citace: 2017, 14 (8), 758–759
+  doi: 10.1038/nmeth.4365
+- rok: 2017
+  skupina: chemoinformatika
+  autori: Voršilák, M.; Svozil, D.
+  nazev: 'Nonpher: computational method for design of hard-to-synthesize structures'
+  casopis: J. Cheminform.
+  citace: 2017, 9, 20
+  doi: 10.1186/s13321-017-0206-2
+- rok: 2017
+  autori: Dršata, T.; Réblová, K.; Besseová, I.; Šponer, J.; Lankaš, F.
+  nazev: 'rRNA C-loops: Mechanical properties of a recurrent structural motif'
+  casopis: J. Chem. Theory Comput.
+  citace: 2017, 13, 3359–3371
+- rok: 2017
+  autori: Bignon, E.; Dršata, T.; Morell, C.; Lankaš, F.; Dumont, E.
+  nazev: 'Interstrand cross-linking implies contrasting structural consequences for DNA: Insights from molecular dynamics'
+  casopis: Nucleic Acids Res.
+  citace: 2017, 45, 2188–2195
+- rok: 2017
+  autori: Zgarbová, M.; Jurečka, P.; Lankaš, F.; Cheatham, T. E., III; Šponer, J.; Otyepka, M.
+  nazev: 'Influence of BII backbone substates on DNA twist: A unified view and comparison of simulation and experiment for all 136 distinct tetranucleotide sequences'
+  casopis: J. Chem. Inf. Model.
+  citace: 2017, 57, 275–287
+- rok: 2016
+  autori: Dans, P. D.; Danilāne, L.; Ivani, I.; Dršata, T.; Lankaš, F.; Hospital, A.; Walther, J.; Pujagut, R. I.; Battistini, F.; Gelpí, J. L.; Lavery, R.; Orozco, M.
+  nazev: Long-timescale dynamics of the Drew-Dickerson dodecamer
+  casopis: Nucleic Acids Res.
+  citace: 2016, 44, 4052–4066
+- rok: 2016
+  autori: Dršata, T.; Zgarbová, M.; Jurečka, P.; Šponer, J.; Lankaš, F.
+  nazev: On the use of molecular dynamics simulations for probing allostery through DNA
+  casopis: Biophys. J.
+  citace: 2016, 110, 874–876
+- rok: 2015
+  skupina: chemoinformatika
+  autori: Šícho, M.; Svozil, D.; Hoksza, D.
+  nazev: Activity-driven exploration of chemical space with morphing
+  casopis: Proc. IEEE BIBM 2015
+  citace: 2015, 1024–1031
+  doi: 10.1109/BIBM.2015.7359824
+- rok: 2015
+  skupina: chemoinformatika
+  autori: Čech, P.; Hoksza, D.; Svozil, D.
+  nazev: 'MultiSETTER: web server for multiple RNA structure comparison'
+  casopis: BMC Bioinformatics
+  citace: 2015, 16, 253
+  doi: 10.1186/s12859-015-0696-8
+- rok: 2015
+  skupina: chemoinformatika
+  autori: Hoksza, D.; Svozil, D.
+  nazev: Multiple 3D RNA structure superposition using neighbor joining
+  casopis: IEEE/ACM Trans. Comput. Biol. Bioinform.
+  citace: 2015, 12 (3), 520–530
+  doi: 10.1109/TCBB.2014.2351810
+- rok: 2015
+  autori: Liebl, K.; Dršata, T.; Lankaš, F.; Lipfert, J.; Zacharias, M.
+  nazev: 'Explaining the striking difference in twist-stretch coupling between DNA and RNA: A comparative molecular dynamics analysis'
+  casopis: Nucleic Acids Res.
+  citace: 2015, 43, 10143–10156
+- rok: 2015
+  autori: Dršata, T.; Lankaš, F.
+  nazev: Multiscale modelling of DNA mechanics
+  casopis: J. Phys. Condens. Matter
+  citace: 2015, 27, 323102
+- rok: 2014
+  skupina: chemoinformatika
+  autori: Škuta, C.; Bartůněk, P.; Svozil, D.
+  nazev: InCHlib – interactive cluster heatmap for web applications
+  casopis: J. Cheminform.
+  citace: 2014, 6, 44
+  doi: 10.1186/s13321-014-0044-4
+- rok: 2014
+  skupina: chemoinformatika
+  autori: Hoksza, D.; Škoda, P.; Voršilák, M.; Svozil, D.
+  nazev: 'Molpher: a software framework for systematic chemical space exploration'
+  casopis: J. Cheminform.
+  citace: 2014, 6, 7
+  doi: 10.1186/1758-2946-6-7
+- rok: 2014
+  skupina: chemoinformatika
+  autori: Schneider, B.; Černý, J.; Svozil, D.; Čech, P.; Gelly, J.-C.; de Brevern, A. G.
+  nazev: Bioinformatic analysis of the protein/DNA interface
+  casopis: Nucleic Acids Res.
+  citace: 2014, 42 (5), 3381–3394
+  doi: 10.1093/nar/gkt1273
+- rok: 2013
+  skupina: chemoinformatika
+  autori: Hoksza, D.; Szepe, P.; Svozil, D.
+  nazev: MultiSETTER – Multiple RNA Structure Similarity Algorithm
+  casopis: Advances in Bioinformatics and Computational Biology (BSB 2013), LNCS 8213
+  citace: 2013, 59–70
+  doi: 10.1007/978-3-319-02624-4_6
+- rok: 2013
+  skupina: chemoinformatika
+  autori: Čech, P.; Kukal, J.; Černý, J.; Schneider, B.; Svozil, D.
+  nazev: Automatic workflow for the classification of local DNA conformations
+  casopis: BMC Bioinformatics
+  citace: 2013, 14, 205
+  doi: 10.1186/1471-2105-14-205
+- rok: 2013
+  skupina: chemoinformatika
+  autori: Mládek, A.; Krepl, M.; Svozil, D.; Čech, P.; Otyepka, M.; Banáš, P.; Zgarbová, M.; Jurečka, P.; Šponer, J.
+  nazev: Benchmark quantum-chemical calculations on a complete set of rotameric families of the DNA sugar-phosphate backbone and their comparison with modern density functional theory
+  casopis: Phys. Chem. Chem. Phys.
+  citace: 2013, 15 (19), 7295–7310
+  doi: 10.1039/C3CP44383C
+- rok: 2013
+  skupina: chemoinformatika
+  autori: Jirát, J.; Čech, P.; Znamenáček, J.; Šimek, M.; Škuta, C.; Vaněk, T.; Dibuszová, E.; Nic, M.; Svozil, D.
+  nazev: Developing and Implementing a Combined Chemistry and Informatics Curriculum for Undergraduate and Graduate Students in the Czech Republic
+  casopis: J. Chem. Educ.
+  citace: 2013, 90 (3), 315–319
+  doi: 10.1021/ed3001446
+- rok: 2012
+  skupina: chemoinformatika
+  autori: Šponer, J.; Mládek, A.; Šponer, J. E.; Svozil, D.; Zgarbová, M.; Banáš, P.; Jurečka, P.; Otyepka, M.
+  nazev: The DNA and RNA sugar–phosphate backbone emerges as the key player. An overview of quantum-chemical, structural biology and simulation studies
+  casopis: Phys. Chem. Chem. Phys.
+  citace: 2012, 14 (44), 15257–15277
+  doi: 10.1039/c2cp41987d
+- rok: 2012
+  skupina: chemoinformatika
+  autori: Banáš, P.; Mládek, A.; Otyepka, M.; Zgarbová, M.; Jurečka, P.; Svozil, D.; Lankaš, F.; Šponer, J.
+  nazev: Can We Accurately Describe the Structure of Adenine Tracts in B-DNA? Reference Quantum-Chemical Computations Reveal Overstabilization of Stacking by Molecular Mechanics
+  casopis: J. Chem. Theory Comput.
+  citace: 2012, 8 (7), 2448–2460
+  doi: 10.1021/ct3001238
+- rok: 2012
+  skupina: chemoinformatika
+  autori: Šponer, J.; Morgado, C. A.; Svozil, D.
+  nazev: Comment on “Computational Model for Predicting Experimental RNA and DNA Nearest-Neighbor Free Energy Rankings”
+  casopis: J. Phys. Chem. B
+  citace: 2012, 116 (28), 8331–8332
+  doi: 10.1021/jp300659f
+- rok: 2012
+  skupina: chemoinformatika
+  autori: Morgado, C. A.; Svozil, D.; Turner, D. H.; Šponer, J.
+  nazev: Understanding the role of base stacking in nucleic acids. MD and QM analysis of tandem GA base pairs in RNA duplexes
+  casopis: Phys. Chem. Chem. Phys.
+  citace: 2012, 14 (36), 12580–12591
+  doi: 10.1039/C2CP40556C
+- rok: 2012
+  skupina: chemoinformatika
+  autori: Čech, P.; Svozil, D.; Hoksza, D.
+  nazev: 'SETTER: web server for RNA structure comparison'
+  casopis: Nucleic Acids Res.
+  citace: 2012, 40 (W1), W42–W48
+  doi: 10.1093/nar/gks560
+- rok: 2012
+  skupina: chemoinformatika
+  autori: Hoksza, D.; Svozil, D.
+  nazev: Efficient RNA pairwise structure comparison by SETTER method
+  casopis: Bioinformatics
+  citace: 2012, 28 (14), 1858–1864
+  doi: 10.1093/bioinformatics/bts301
+- rok: 2011
+  skupina: chemoinformatika
+  autori: Čech, P.; Svozil, D.
+  nazev: 'mmView: a web-based viewer of the mmCIF format'
+  casopis: BMC Res. Notes
+  citace: 2011, 4, 121
+  doi: 10.1186/1756-0500-4-121
+- rok: 2011
+  skupina: chemoinformatika
+  autori: Hoksza, D.; Svozil, D.
+  nazev: Exploration of Chemical Space by Molecular Morphing
+  casopis: IEEE BIBE 2011, Taiwan
+  citace: 2011, 201–208
+  doi: 10.1109/BIBE.2011.38
+- rok: 2011
+  skupina: chemoinformatika
+  autori: Hoksza, D.; Svozil, D.
+  nazev: SETTER – RNA SEcondary sTructure-based TERtiary Structure Similarity Algorithm
+  casopis: ISBRA 2011, LNBI 6674
+  citace: 2011, 37–49
+  doi: 10.1007/978-3-642-21260-4_8
+- rok: 2010
+  skupina: chemoinformatika
+  autori: Svozil, D.
+  nazev: Multilayer Neural Networks in Bioinformatics
+  casopis: Artificial Intelligence and Cognitive Science II (Kvasnička, V.; Pospíchal, J., eds.), STU Bratislava
+  citace: '2010'
+- rok: 2010
+  skupina: chemoinformatika
+  autori: Mládek, A.; Šponer, J. E.; Jurečka, P.; Banáš, P.; Otyepka, M.; Svozil, D.; Šponer, J.
+  nazev: 'Conformational Energies of DNA Sugar-Phosphate Backbone: Reference QM Calculations and a Comparison with Density Functional Theory and Molecular Mechanics'
+  casopis: J. Chem. Theory Comput.
+  citace: 2010, 6 (12), 3817–3835
+  doi: 10.1021/ct1004593
+- rok: 2010
+  skupina: chemoinformatika
+  autori: Morgado, C. A.; Jurečka, P.; Svozil, D.; Hobza, P.; Šponer, J.
+  nazev: Reference MP2/CBS and CCSD(T) quantum-chemical calculations on stacked adenine dimers. Comparison with DFT-D, MP2.5, SCS(MI)-MP2, M06-2X, CBS(SCS-D) and force field descriptions
+  casopis: Phys. Chem. Chem. Phys.
+  citace: 2010, 12 (14), 3522–3534
+  doi: 10.1039/b924461a
+- rok: 2010
+  skupina: chemoinformatika
+  autori: Svozil, D.; Hobza, P.; Šponer, J.
+  nazev: Comparison of Intrinsic Stacking Energies of Ten Unique Dinucleotide Steps in A-RNA and B-DNA Duplexes. Can We Determine Correct Order of Stability by Quantum-Chemical Calculations?
+  casopis: J. Phys. Chem. B
+  citace: 2010, 114 (2), 1191–1203
+  doi: 10.1021/jp910788e

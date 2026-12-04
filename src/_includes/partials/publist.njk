@@ -1,0 +1,16 @@
+{%- set groups = list | byYear -%}
+{%- if groups.length > 1 %}
+<nav class="ynav" id="ynav" aria-label="Přejít na rok"><span>Rok:</span>{% for g in groups %}<a href="#r{{ g.year }}">{{ g.year }}</a>{% endfor %}</nav>
+{%- endif %}
+<div id="publist">
+{%- for g in groups %}
+<section class="pyear" data-year="{{ g.year }}"><h2 id="r{{ g.year }}">{{ g.year }}</h2><ul class="pub">
+{%- for p in g.items %}
+{% include "partials/pub.njk" %}
+{%- endfor %}
+</ul></section>
+{%- else %}
+<p>Nic nenalezeno.</p>
+{%- endfor %}
+<p class="pempty" hidden>Nic nenalezeno.</p>
+</div>

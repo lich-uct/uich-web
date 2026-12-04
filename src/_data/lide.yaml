@@ -1,0 +1,94 @@
+# Lidé na ústavu. Pořadí v souboru = pořadí na stránce /o-ustavu/lide/.
+#   jmeno     celé jméno s tituly
+#   role      krátký popis (může chybět)
+#   skupina   chemoinformatika | bioinformatika (u lidí mimo skupiny vynechte)
+#   telefony  číslo profilu v telefonním seznamu VŠCHT (https://telefony.vscht.cz/cs/Person/ČÍSLO)
+#   autor     jak se jméno píše v seznamu autorů publikací (např. "Svozil, D."); podle toho vzniká stránka s publikacemi člověka
+#   slug      část adresy stránky s publikacemi: /vyzkum/publikace/autor/SLUG/
+zamestnanci:
+- jmeno: prof. Mgr. Daniel Svozil, Ph.D.
+  role: vedoucí ústavu, garant magisterského a doktorského studia
+  skupina: chemoinformatika
+  telefony: 470
+  autor: Svozil, D.
+  slug: svozil
+- jmeno: Ing. Martin Šícho, Ph.D.
+  role: zástupce vedoucího ústavu, vedoucí skupiny, garant bakalářského studia
+  skupina: chemoinformatika
+  telefony: 1106
+  autor: Šícho, M.
+  slug: sicho
+- jmeno: Ing. Jiří Znamenáček
+  role: tajemník ústavu
+  telefony: 548
+  autor: Znamenáček, J.
+  slug: znamenacek
+- jmeno: Ing. Ivan Čmelo, Ph.D.
+  role: výzkumný pracovník, BOZP, PO, ZVT, zdravotník
+  skupina: chemoinformatika
+  telefony: 888
+  autor: Čmelo, I.
+  slug: cmelo
+- jmeno: M.Sc. Wim Dehaen, Ph.D.
+  role: výzkumný pracovník
+  skupina: chemoinformatika
+  telefony: 1476
+  autor: Dehaen, W.
+  slug: dehaen
+- jmeno: Ing. Milan Voršilák, Ph.D.
+  role: výzkumný pracovník
+  skupina: chemoinformatika
+  telefony: 934
+  autor: Voršilák, M.
+  slug: vorsilak
+- jmeno: M.Sc. Kyrylo Klimenko, Ph.D.
+  role: výzkumný pracovník
+  skupina: chemoinformatika
+  telefony: 4633
+  autor: Klimenko, K.
+  slug: klimenko
+- jmeno: Mgr. Jan Pačes, Ph.D.
+  role: koordinátor studia za ÚMG AV ČR, školitel bioinformatických prací
+  telefony: 1839
+  autor: Pačes, J.
+  slug: paces
+- jmeno: Mgr. Michal Kolář, Ph.D.
+  role: školitel bioinformatických prací
+  telefony: 1841
+  autor: Kolář, M.
+  slug: kolar
+- jmeno: doc. Ing. Filip Lankaš, Ph.D.
+  role: pedagogický pracovník
+  telefony: 1385
+  autor: Lankaš, F.
+  slug: lankas
+- jmeno: Ing. Jiří Jirát, Ph.D.
+  role: správce chemických databází
+  telefony: 532
+  autor: Jirát, J.
+  slug: jirat
+doktorandi:
+- jmeno: M.Sc. Joanna Ceklarz
+  role: doktorandka
+  skupina: chemoinformatika
+  telefony: 4223
+  autor: Ceklarz, J.
+  slug: ceklarz
+- jmeno: Ing. Antonín Dušek
+  role: doktorand
+  skupina: chemoinformatika
+  telefony: 4721
+  autor: Dušek, A.
+  slug: dusek
+- jmeno: Ing. Jozef Fülöp
+  role: doktorand
+  skupina: chemoinformatika
+  telefony: 4037
+  autor: Fülöp, J.
+  slug: fulop
+- jmeno: Ing. Martin Radocha
+  role: doktorand
+  skupina: chemoinformatika
+  telefony: 3693
+  autor: Radocha, M.
+  slug: radocha

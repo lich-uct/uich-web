@@ -1,0 +1,14 @@
+---
+id: mapa-webu
+---
+<div class="wrap narrow smap">
+  <h1>Mapa webu</h1>
+  <ul>
+    <li><a href="/">Úvodní stránka</a></li>
+    {%- for n in site.nav %}
+    <li><a href="{{ site.pages[n.id].url }}">{{ site.pages[n.id].title }}</a>
+      {%- if n.items.length %}<ul>{% for i in n.items %}{% if i[0] != n.id %}<li><a href="{{ site.pages[i[0]].url }}">{{ site.pages[i[0]].title }}</a>{% if i[0] == "pro-studenty" %}<ul><li><a href="{{ site.pages.studovna.url }}">{{ site.pages.studovna.title }}</a></li></ul>{% endif %}{% if i[0] == "vyzkum" %}{% endif %}</li>{% endif %}{% if n.id == "vyzkum" and i[0] == "vyzkum" %}<li><a href="{{ site.pages['skupina-chemoinformatika'].url }}">Skupina Chemoinformatika</a></li><li><a href="{{ site.pages['skupina-bioinformatika'].url }}">Skupina Bioinformatika</a></li>{% endif %}{% endfor %}</ul>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</div>
