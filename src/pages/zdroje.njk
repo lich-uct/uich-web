@@ -1,0 +1,16 @@
+---
+id: zdroje
+---
+<div class="wrap">
+  <h1>Výukové zdroje</h1>
+  <p class="lead">Vybrali jsme kvalitní kurzy, texty a videa zdarma. Pro zvědavé středoškoláky, naše studenty i kolegy, kteří chtějí obor rychle nasát.</p>
+  <div id="rlist">
+  {%- for a in site.resourceAreas %}{% set G = zdroje | where("oblast", a.key) %}{% if G.length %}
+  <section class="rsc rsc-{{ a.css }}"><h2 class="rsec">{{ a.name }}</h2><div class="res">
+  {%- for r in G %}
+    <div class="rs"><h4><a href="{{ r.url }}">{{ r.nazev }}</a></h4><div class="meta"><span>{{ r.typ }}</span><span>{{ r.jazyk }}</span></div><p>{{ r.popis | safe }}</p></div>
+  {%- endfor %}
+  </div></section>
+  {%- endif %}{% endfor %}
+  </div>
+</div>

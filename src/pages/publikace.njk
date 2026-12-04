@@ -1,0 +1,20 @@
+---
+id: publikace
+---
+<div class="wrap">
+  <h1>Publikace</h1>
+  <div class="pfilt">
+    <div class="pf-col" role="group" aria-labelledby="pfl1">
+      <p class="pf-l" id="pfl1">Filtrovat podle výzkumné skupiny autorů</p>
+      <div class="chips" id="pubchips"><button type="button" class="chip on" data-v="all">Všechny</button><button type="button" class="chip" data-v="chemoinformatika">Skupina Chemoinformatika</button><button type="button" class="chip" data-v="bioinformatika">Skupina Bioinformatika</button><button type="button" class="chip" data-v="">Další práce ústavu</button></div>
+      <p class="pf-h">Filtr třídí práce podle výzkumných skupin, ne podle tématu. „Další práce ústavu“ jsou práce s afiliací ústavu mimo obě skupiny.</p>
+    </div>
+    <div class="pf-col">
+      <label class="pf-l" for="pubq">Hledat v publikacích</label>
+      <input class="search" id="pubq" type="search" placeholder="Autor, název, časopis" aria-describedby="pubqh" autocomplete="off">
+      <p class="pf-h" id="pubqh">Hledá se ve všech autorech, i v těch, kteří se v citaci skrývají pod „et al.“</p>
+    </div>
+  </div>
+  {%- set list = publikace %}
+  {% include "partials/publist.njk" %}
+</div>

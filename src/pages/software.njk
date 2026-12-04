@@ -1,0 +1,14 @@
+---
+id: software
+---
+<div class="wrap">
+  <h1>Software a data</h1>
+  <p class="lead">Naše nástroje jsou open source a volně k použití.</p>
+  <div class="chips" id="swchips"><button type="button" class="chip on" data-v="all">Všechny skupiny</button><button type="button" class="chip" data-v="chemoinformatika">Chemoinformatika</button><button type="button" class="chip" data-v="bioinformatika">Bioinformatika</button></div>
+  <div class="sw" id="swlist">
+  {%- for s in software %}
+    <div class="card" data-g="{{ s.skupina }}"><h3>{{ s.nazev }}</h3><p>{{ s.popis }}</p><div class="swl">{% for o in s.odkazy %}<a href="{{ o.url }}">{{ o.text }}</a>{% endfor %}</div><span class="grp" title="výzkumná skupina">{{ site.groups[s.skupina].name }}</span></div>
+  {%- endfor %}
+  </div>
+  <p class="note" id="swempty" hidden>Skupina Bioinformatika zatím žádné nástroje nezveřejnila.</p>
+</div>

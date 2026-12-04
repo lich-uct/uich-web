@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{ csp }}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{ "Úvodní stránka" if navId == "uvod" else title }} – {{ site.name }}</title>
+{% if description %}<meta name="description" content="{{ description }}">{% endif %}
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/open-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/syne-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/web.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Přeskočit na obsah</a>
+{% set top = navId | topOf(site.pages) %}
+<div class="wrap">
+  <div class="hd">
+    <a class="logo" href="/" aria-label="Úvodní stránka">
+      <img src="/assets/img/logo-uich.png" alt="Ústav informatiky a chemie VŠCHT Praha" class="logoimg" width="199" height="44">
+    </a>
+    <span class="chev" aria-hidden="true">⌄</span>
+    <div class="util"><span>Fakulty a další weby</span><span>E-systémy školy</span><span class="flag" title="English version (bude následovat)">EN</span></div>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mn">Menu</button>
+  </div>
+  <nav class="mn" id="mn" aria-label="Hlavní menu">
+    {%- for n in site.nav %}
+    <div class="mi"><a href="{{ site.pages[n.id].url }}"{% if n.id == top %} class="on" aria-current="{{ 'page' if n.id == navId else 'true' }}"{% endif %}>{{ n.title }}</a>
+      {%- if n.items.length %}<div class="dd">{% for i in n.items %}<a href="{{ site.pages[i[0]].url }}"{% if i[0] == navId %} aria-current="page"{% endif %}>{{ i[1] }}</a>{% endfor %}</div>{% endif -%}
+    </div>
+    {%- endfor %}
+  </nav>
+  <nav class="bc" aria-label="Drobečková navigace">
+    <a href="https://www.vscht.cz">VŠCHT Praha</a><i>›</i><a href="https://fcht.vscht.cz">FCHT</a><i>›</i>
+    {%- set ch = navId | crumbs(site.pages) -%}
+    {%- for x in ch -%}
+      {%- set label = ("Ústav informatiky a chemie" if (x == "uvod" and ch.length > 1) else site.pages[x].title) -%}
+      {%- if loop.last and not extraCrumb -%}<span aria-current="page">{{ label }}</span>
+      {%- else -%}<a href="{{ site.pages[x].url }}">{{ label }}</a><i>›</i>{%- endif -%}
+    {%- endfor -%}
+    {%- if extraCrumb %}<span aria-current="page">{{ extraCrumb }}</span>{% endif %}
+  </nav>
+</div>
+
+<main id="main">
+{{ content | safe }}
+</main>
+
+<footer class="ft"><div class="wrap">
+  <div class="row">
+    <a class="logo" href="/"><img src="/assets/img/logo-vscht.png" alt="Vysoká škola chemicko-technologická v Praze" class="logoimg ft" width="205" height="40"></a>
+    <div class="soc"><a href="https://x.com/vscht" aria-label="X">X</a><a href="https://www.facebook.com/vscht" aria-label="Facebook">f</a><a href="https://www.linkedin.com/school/vysok%C3%A1-%C5%A1kola-chemicko-technologick%C3%A1-v-praze/" aria-label="LinkedIn">in</a><a href="https://www.instagram.com/vschtpraha" aria-label="Instagram">ig</a><a href="https://www.youtube.com/user/VSCHTPraha" aria-label="YouTube">▶</a></div>
+  </div>
+  <p>(c) {{ build.year }} <b>VŠCHT Praha</b> | Technická 5, 166 28 Praha 6 – Dejvice, IČ: 60461373, DIČ: CZ60461373, <a href="https://www.vscht.cz/kontakt">Další kontakty</a></p>
+  <p>Za informace odpovídá Oddělení komunikace | Technický správce Výpočetní centrum | <a href="https://www.vscht.cz/prohlaseni-o-pristupnosti">Prohlášení o přístupnosti</a> | <a href="/mapa-webu/">Mapa webu</a></p>
+</div></footer>
+</body>
+</html>

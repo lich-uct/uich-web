@@ -1,0 +1,2 @@
+{%- set npub = (publikace | pubsOf(p.autor)).length -%}
+<div class="per" data-g="{{ p.skupina or '' }}"><div class="av">{{ p.jmeno | initials }}</div><div><b>{{ p.jmeno }}</b>{% if p.role %}<small>{{ p.role }}</small>{% endif %}{% if p.skupina %}<span class="grp" title="výzkumná skupina">skupina {{ site.groups[p.skupina].name }}</span>{% endif %}<a href="https://telefony.vscht.cz/cs/Person/{{ p.telefony }}">profil v telefonním seznamu</a>{% if npub %}<a class="plink" href="/vyzkum/publikace/autor/{{ p.slug }}/">publikace ({{ npub }})</a>{% endif %}</div></div>
